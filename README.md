@@ -89,11 +89,3 @@ different? Why does the order matter in `CachedDocument(TimedDocument(...))` vs
 for `.png`, `.jpg`, `.jpeg`, `.tif`, `.tiff` (case does not matter), and raises `ValueError` for
 anything else. New formats are added with `register(".csv", CsvDocument)`, **not** by editing an
 `if/elif` chain. **Think about:** which SOLID principle does the registry follow?
-
-## What to submit
-
-The link to your repository goes into Moodle together with the Java project (`ooad-flower-store`).
-The last commit before the deadline is graded:
-
-* all the tests pass in **GitHub Actions** (green check), including the Tesseract test;
-* you did not change the given tests (you may add your own).
